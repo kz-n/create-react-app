@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FlacSync</string>
+    <string name="searching">Searching for the other device…</string>
+    <string name="connected_to">Connected to %1$s</string>
+    <string name="sync_master">this device is the clock master</string>
+    <string name="sync_in_progress">measuring clock offset…</string>
+    <string name="pick_flac">Choose a FLAC file</string>
+    <string name="no_track">No track loaded</string>
+    <string name="play">Play on both devices</string>
+    <string name="pause">Pause</string>
+    <string name="drift_ms">sync drift: %1$d ms</string>
+    <string name="output_via">Audio output: %1$s</string>
+    <string name="latency_hint">If this device sounds late compared to the other, lower this; if it sounds early, raise it. Bluetooth earbuds usually need 150–300 ms.</string>
+    <string name="latency_ms">%1$d ms</string>
+</resources>

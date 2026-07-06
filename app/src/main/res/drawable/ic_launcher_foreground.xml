@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two linked play triangles: two devices playing the same audio in sync. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#7C9EF8"
+        android:pathData="M34,38 L34,62 L52,50 Z" />
+    <path
+        android:fillColor="#C4B5FD"
+        android:pathData="M56,46 L56,70 L74,58 Z" />
+    <path
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M40,70 Q54,80 68,42" />
+</vector>
